@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Story & Local Art | Jo’s Cafe — San Marcos, TX</title>
+<meta name="description" content="Meet co-owners Elizabeth Rios and Leah Molina and learn about Jo’s Cafe’s Mary Street cottage and monthly San Marcos artist showcase.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#231A15">
+<link rel="icon" href="../brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../brand/favicon-32.png">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<link rel="preload" href="../fonts/pacifico-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/outfit-600.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>@font-face{font-family:'Young Serif';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/pacifico-400.woff2') format('woff2');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/outfit-400.woff2') format('woff2');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/outfit-500.woff2') format('woff2');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/outfit-600.woff2') format('woff2');}
+@font-face{font-family:'Outfit';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/outfit-700.woff2') format('woff2');}
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --dark:#231A15;
+  --dark2:#2F231C;
+  --dark3:#3E2E25;
+  --light:#F8F4EC;
+  --alt:#EFE9DC;
+  --sage:#E5ECE7;
+  --card:#FFFDF9;
+  --ink:#231A15;
+  --muted:#5B4E45;
+  --ink-d:#FAF6EE;
+  --muted-d:#D8CCC0;
+  --teal:#1D8A96;
+  --teal-h:#156E78;
+  --teal-d:#0E5159;
+  --teal-l:#63C5CF;
+  --paprika:#C4572D;
+  --paprika-h:#A54520;
+  --paprika-d:#7E3214;
+  --line:rgba(35,26,21,.13);
+  --line-d:rgba(250,246,238,.15);
+  --fd:'Young Serif',Georgia,serif;
+  --fb:'Outfit',system-ui,-apple-system,sans-serif;
+  --r:12px;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fb);font-size:16px;line-height:1.62;color:var(--ink);background:var(--light);overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--fd);font-weight:400;margin:0;line-height:1.12;letter-spacing:-0.01em}
+p{margin:0}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 18px}
+@media(min-width:900px){.wrap{padding:0 28px}}
+.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#fff;padding:10px 14px;z-index:200;font-weight:600;border-radius:6px}
+.skip:focus{left:10px;top:10px}
+
+/* Tactile textures */
+.tex-light{background-color:var(--light);background-image:url('../brand/tex-light.webp'),radial-gradient(circle at 12% 14%,rgba(29,138,150,.06),transparent 46%);background-repeat:repeat,no-repeat;background-size:240px 240px,100% 100%}
+.tex-alt{background-color:var(--alt);background-image:url('../brand/tex-light.webp'),radial-gradient(circle at 88% 18%,rgba(196,87,45,.06),transparent 44%);background-repeat:repeat,no-repeat;background-size:240px 240px,100% 100%}
+.tex-sage{background-color:var(--sage);background-image:url('../brand/tex-light.webp');background-repeat:repeat;background-size:240px 240px}
+.tex-dark{background-color:var(--dark);background-image:url('../brand/tex-dark.webp'),radial-gradient(circle at 82% 20%,rgba(29,138,150,.18),transparent 52%);background-repeat:repeat,no-repeat;background-size:240px 240px,100% 100%;color:var(--ink-d)}
+
+/* LFA Demo Bar */
+.demobar{background:#16100D;color:#DED4C9;font-size:12.5px;border-bottom:1px solid rgba(255,255,255,.08)}
+.demobar .wrap{display:flex;align-items:center;gap:10px;min-height:36px;padding-top:6px;padding-bottom:6px}
+.demobar img{height:18px;width:auto;flex:0 0 auto;opacity:.92}
+.demobar p{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demobar strong{color:#fff;font-weight:700;letter-spacing:.06em;font-size:11.5px}
+.demobar a{color:var(--teal-l);text-decoration:none;font-weight:600;white-space:nowrap}
+.demobar a:hover{text-decoration:underline}
+.db-long{display:none}
+@media(min-width:680px){.db-long{display:inline}.db-short{display:none}}
+
+/* Compact single-row header */
+.site-header{position:sticky;top:0;z-index:80;background:rgba(248,244,236,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr-row{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
+.brand-link{display:inline-flex;align-items:center;text-decoration:none;flex:0 0 auto}
+.brand-link img{height:42px;width:auto;display:block}
+@media(min-width:900px){.hdr-row{height:76px}.brand-link img{height:46px}}
+.nav-desktop{display:none;align-items:center;gap:24px}
+.nav-desktop a{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);padding:6px 2px;position:relative;transition:color .15s}
+.nav-desktop a:hover,.nav-desktop a.active{color:var(--teal-h)}
+.nav-desktop a.active::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2.5px;background:var(--teal);border-radius:2px}
+.hdr-actions{display:none;align-items:center;gap:12px}
+@media(min-width:900px){.nav-desktop,.hdr-actions{display:flex}}
+.menu-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 13px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-family:var(--fb);font-weight:600;font-size:14px;cursor:pointer;box-shadow:0 2px 0 rgba(35,26,21,.10)}
+.menu-btn svg{width:20px;height:20px}
+@media(min-width:900px){.menu-btn{display:none}}
+
+/* Mobile drawer */
+.mob-drawer{display:none;background:var(--card);border-bottom:1px solid var(--line);padding:14px 18px 20px;box-shadow:0 14px 30px rgba(35,26,21,.12)}
+.mob-drawer.open{display:block}
+.mob-drawer nav{display:flex;flex-direction:column;gap:4px;margin-bottom:14px}
+.mob-drawer nav a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:16px;color:var(--ink)}
+.mob-drawer nav a.active{background:rgba(29,138,150,.11);color:var(--teal-h)}
+.mob-drawer .mob-cta{display:grid;grid-template-columns:1fr;gap:10px}
+
+/* Tactile 3D CTA Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--fb);font-weight:600;font-size:15.5px;line-height:1.15;text-decoration:none;padding:13px 22px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease,filter .15s ease;user-select:none}
+.btn-sm{padding:10px 16px;font-size:14.5px;border-radius:9px}
+.btn-primary{
+  color:#FFFDF9;
+  background:linear-gradient(180deg,#259DA9 0%,#1D8A96 55%,#17737D 100%);
+  border-color:#125E67;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 3px 0 #0E5159,0 7px 16px rgba(14,81,89,.24);
+  text-shadow:0 1px 1px rgba(0,0,0,.18);
+}
+.btn-primary:hover{filter:brightness(1.05);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 4px 0 #0E5159,0 10px 20px rgba(14,81,89,.28)}
+.btn-primary:active{transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(0,0,0,.22),0 1px 0 #0E5159,0 2px 6px rgba(14,81,89,.2)}
+
+.btn-warm{
+  color:#FFFDF9;
+  background:linear-gradient(180deg,#D6673A 0%,#C4572D 55%,#A94722 100%);
+  border-color:#8A3617;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.36),0 3px 0 #7E3214,0 7px 16px rgba(126,50,20,.24);
+  text-shadow:0 1px 1px rgba(0,0,0,.18);
+}
+.btn-warm:hover{filter:brightness(1.05);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.40),0 4px 0 #7E3214,0 10px 20px rgba(126,50,20,.28)}
+.btn-warm:active{transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(0,0,0,.22),0 1px 0 #7E3214,0 2px 6px rgba(126,50,20,.2)}
+
+.btn-outline{
+  color:var(--ink);
+  background:linear-gradient(180deg,#FFFFFF 0%,#F5EFE3 100%);
+  border-color:rgba(35,26,21,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 3px 0 rgba(35,26,21,.16),0 6px 14px rgba(35,26,21,.08);
+}
+.btn-outline:hover{transform:translateY(-1px);border-color:var(--teal);color:var(--teal-h)}
+.btn-outline:active{transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(0,0,0,.08),0 1px 0 rgba(35,26,21,.16)}
+
+.btn-ghost-dark{
+  color:var(--ink-d);
+  background:linear-gradient(180deg,rgba(255,255,255,.11) 0%,rgba(255,255,255,.04) 100%);
+  border-color:rgba(250,246,238,.28);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 0 rgba(0,0,0,.38),0 6px 14px rgba(0,0,0,.22);
+}
+.btn-ghost-dark:hover{transform:translateY(-1px);background:linear-gradient(180deg,rgba(255,255,255,.17) 0%,rgba(255,255,255,.07) 100%)}
+.btn-ghost-dark:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.38)}
+
+/* Trade icons */
+.ti{width:22px;height:22px;flex:0 0 auto;display:inline-block}
+.icon-badge{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:11px;background:rgba(29,138,150,.12);color:var(--teal-h);border:1px solid rgba(29,138,150,.22);flex:0 0 auto}
+.icon-badge.warm{background:rgba(196,87,45,.12);color:var(--paprika-h);border-color:rgba(196,87,45,.22)}
+.icon-badge.dark{background:rgba(99,197,207,.14);color:var(--teal-l);border-color:rgba(99,197,207,.28)}
+
+/* Eyebrow & Headings */
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-h);margin-bottom:10px}
+.eyebrow.warm{color:var(--paprika-h)}
+.tex-dark .eyebrow{color:var(--teal-l)}
+.section{padding:54px 0}
+@media(min-width:900px){.section{padding:76px 0}}
+.sec-head{max-width:680px;margin-bottom:32px}
+.sec-head h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.tex-dark .sec-head p{color:var(--muted-d)}
+
+/* Hero — cleanly separated headline & real photo */
+.hero{padding:22px 0 38px}
+@media(min-width:900px){.hero{padding:52px 0 68px}}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr 0.95fr;gap:48px}}
+.hero h1{font-size:clamp(31px,7.8vw,52px);line-height:1.08;color:var(--ink);margin-bottom:14px}
+.hero .lead{font-size:17px;line-height:1.58;color:var(--muted);margin-bottom:22px;max-width:540px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.hero-ctas .btn{flex:1 1 140px;white-space:nowrap;padding:13px 16px}
+@media(min-width:600px){.hero-ctas .btn{flex:0 0 auto}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:13px;border-top:1px solid var(--line);font-size:13.8px;color:var(--muted)}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px;font-weight:500}
+.hero-meta strong{color:var(--ink);font-weight:600}
+.hero-media{position:relative}
+.photo-frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px rgba(35,26,21,.15);background:var(--dark)}
+.photo-frame img{width:100%;height:auto;object-fit:cover}
+.hero-caption{margin-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--muted);padding:0 4px}
+.hero-caption strong{color:var(--teal-h);font-weight:600}
+
+/* Info Strip */
+.info-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+.info-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.info-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.info-grid{grid-template-columns:repeat(4,1fr)}}
+.info-item{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:12px 14px;box-shadow:0 2px 6px rgba(35,26,21,.04)}
+.info-item strong{display:block;font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.25}
+.info-item span{display:block;font-size:13.5px;color:var(--muted);line-height:1.3}
+
+/* Cards & Grids */
+.grid-3{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:760px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.grid-2{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:820px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:0 4px 16px rgba(35,26,21,.06);display:flex;flex-direction:column}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--dark2)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-img img{transform:scale(1.03)}
+.card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-top{display:flex;align-items:center;gap:11px}
+.card-body h3{font-size:21px;color:var(--ink)}
+.card-body p{color:var(--muted);font-size:15px}
+.card-list{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:14.5px}
+.card-list li{display:flex;justify-content:space-between;gap:10px;padding-top:7px;border-top:1px dashed var(--line)}
+.card-list .price{font-weight:700;color:var(--teal-h);white-space:nowrap}
+
+/* Story Split */
+.split{display:grid;grid-template-columns:1fr;gap:28px;align-items:center}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:48px}}
+.split-dark-box{background:rgba(255,255,255,.05);border:1px solid var(--line-d);border-radius:14px;padding:22px;margin-top:20px;display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:560px){.split-dark-box{grid-template-columns:1fr 1fr}}
+.stat-mini{display:flex;align-items:flex-start;gap:12px}
+.stat-mini strong{display:block;font-size:16px;color:var(--ink-d);font-weight:600}
+.stat-mini span{display:block;font-size:14px;color:var(--muted-d);line-height:1.4}
+
+/* Reviews (verbatim, zero star ratings) */
+.quote-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:0 4px 14px rgba(35,26,21,.05)}
+.quote-mark{font-family:var(--fd);font-size:38px;line-height:1;color:var(--teal);opacity:.55;margin-bottom:-10px}
+.quote-card blockquote{margin:0;font-size:15.5px;line-height:1.58;color:var(--ink)}
+.quote-author{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+.quote-author strong{color:var(--ink);font-weight:600}
+
+/* Menu page tables */
+.menu-section{margin-bottom:36px}
+.menu-cat-head{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--teal)}
+.menu-cat-head h2{font-size:26px}
+.menu-cat-head span{font-size:14px;color:var(--muted);margin-left:auto}
+.menu-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.menu-grid{grid-template-columns:repeat(2,1fr);gap:14px 24px}}
+.menu-item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.menu-item h3{font-family:var(--fb);font-weight:700;font-size:16px;color:var(--ink);margin-bottom:3px}
+.menu-item p{font-size:14px;color:var(--muted);line-height:1.45}
+.menu-item .mprice{font-weight:700;font-size:15.5px;color:var(--teal-h);white-space:nowrap}
+.pill-grid{display:flex;flex-wrap:wrap;gap:9px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:14.5px;font-weight:600;color:var(--ink);box-shadow:0 1px 3px rgba(35,26,21,.05)}
+.pill.sig{background:rgba(29,138,150,.10);border-color:rgba(29,138,150,.32);color:var(--teal-h)}
+
+/* Page header (subpages) */
+.page-hero{padding:34px 0 36px;border-bottom:1px solid var(--line)}
+.page-hero h1{font-size:clamp(30px,6.5vw,46px);margin-bottom:10px}
+.page-hero p{font-size:17px;color:var(--muted);max-width:640px}
+
+/* Contact form */
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 6px 20px rgba(35,26,21,.06)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:14px;font-weight:600;margin-bottom:5px;color:var(--ink)}
+.field input,.field textarea,.field select{width:100%;font-family:var(--fb);font-size:15px;padding:11px 13px;border-radius:9px;border:1px solid rgba(35,26,21,.22);background:#fff;color:var(--ink)}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+.form-note{font-size:13px;color:var(--muted);margin-top:10px}
+.map-box{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:280px;background:var(--alt)}
+.map-box iframe{width:100%;height:310px;border:0;display:block}
+
+/* Footer */
+.site-footer{padding:48px 0 28px;border-top:1px solid var(--line-d)}
+.ftr-grid{display:grid;grid-template-columns:1fr;gap:28px;margin-bottom:32px}
+@media(min-width:820px){.ftr-grid{grid-template-columns:1.3fr 1fr 1fr;gap:40px}}
+.ftr-logo{height:44px;width:auto;margin-bottom:14px}
+.site-footer p,.site-footer li{font-size:14.5px;color:var(--muted-d)}
+.site-footer h4{font-family:var(--fb);font-weight:700;font-size:13.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-l);margin-bottom:12px}
+.ftr-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ftr-links a{text-decoration:none;color:var(--muted-d)}
+.ftr-links a:hover{color:#fff;text-decoration:underline}
+.ftr-bottom{padding-top:20px;border-top:1px solid var(--line-d);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted-d)}
+.lfa-credit{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--muted-d)}
+.lfa-credit img{height:18px;width:auto}
+.lfa-credit:hover{color:#fff}
+
+/* San Marvelous revision */
+@font-face{font-family:'Pacifico';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/pacifico-400.woff2') format('woff2');}
+:root{
+  --wall:#4CB3C8;
+  --wall-deep:#15616E;
+  --wall-ink:#0E4650;
+  --steel:#11141B;
+  --steel2:#1C212B;
+  --sign:#F7FBFC;
+  --sky:#65BEFF;
+  --neon:#C45247;
+  --neon-deep:#B4453C;
+  --wood:#8A6244;
+  --light:#F4FBFC;
+  --alt:#E5F6F8;
+  --sage:#D7F0F4;
+  --card:#FFFFFF;
+  --ink:#11141B;
+  --muted:#2C4650;
+  --ink-d:#F7FBFC;
+  --muted-d:#D5E7EC;
+  --teal:#15616E;
+  --teal-h:#0E4650;
+  --teal-d:#0A343C;
+  --teal-l:#8EDCEA;
+  --paprika:#B4453C;
+  --paprika-h:#8E342E;
+  --paprika-d:#6E2824;
+  --line:rgba(17,20,27,.16);
+  --line-d:rgba(247,251,252,.16);
+  --fd:'Pacifico','Segoe Script',cursive;
+  --fb:'Outfit',system-ui,-apple-system,sans-serif;
+}
+body{background:var(--light);color:var(--ink)}
+h1,h2,h3,h4{font-family:var(--fd);font-weight:400;letter-spacing:0;line-height:1.22}
+.menu-item h3,.card-list,.site-footer h4{font-family:var(--fb)}
+.site-footer h4{font-family:var(--fb)}
+
+/* slatted pergola texture over existing grain */
+.tex-light,.tex-alt,.tex-sage{
+  background-image:
+    repeating-linear-gradient(90deg, rgba(17,20,27,.035) 0 2px, transparent 2px 18px),
+    url('../brand/tex-light.webp'),
+    radial-gradient(circle at 10% 0%, rgba(101,190,255,.22), transparent 42%);
+  background-repeat:repeat,repeat,no-repeat;
+  background-size:auto,240px 240px,100% 100%;
+}
+.tex-light{background-color:#F3FBFC}
+.tex-alt{background-color:#E7F6F8}
+.tex-sage{background-color:#D5F1F5}
+.tex-dark{
+  background-color:#11141B;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(76,179,200,.10) 0 2px, transparent 2px 22px),
+    url('../brand/tex-dark.webp'),
+    radial-gradient(circle at 80% 0%, rgba(76,179,200,.22), transparent 48%);
+  background-repeat:repeat,repeat,no-repeat;
+  background-size:auto,240px 240px,100% 100%;
+  color:var(--ink-d);
+}
+
+.demobar{background:#0B0D12;color:#E7F4F7;border-bottom:3px solid #11141B}
+.demobar a{color:#8EDCEA}
+
+.site-header{
+  background:rgba(76,179,200,.97);
+  border-bottom:4px solid #11141B;
+  box-shadow:0 3px 0 rgba(17,20,27,.18);
+}
+.nav-desktop a{color:#11141B}
+.nav-desktop a:hover,.nav-desktop a.active{color:#0A343C}
+.nav-desktop a.active::after{background:#11141B;height:3px}
+.menu-btn{
+  background:linear-gradient(180deg,#ffffff 0%,#eef8fa 100%);
+  border:1.5px solid #11141B;
+  color:#11141B;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 3px 0 #11141B;
+}
+.mob-drawer{background:#F7FBFC;border-bottom:4px solid #11141B}
+.mob-drawer nav a{color:#11141B}
+.mob-drawer nav a.active{background:rgba(76,179,200,.28);color:#0A343C}
+
+.brand-link img{height:44px}
+@media(min-width:900px){.brand-link img{height:46px}}
+
+/* string lights under header */
+.lights{
+  height:18px;
+  background:
+    radial-gradient(circle at 12px 7px, #fff6d8 0 2.2px, #f0c36a 3px, transparent 4.2px),
+    radial-gradient(circle at 12px 7px, rgba(255,214,120,.55) 0 6px, transparent 7px);
+  background-size:28px 18px;
+  background-color:#11141B;
+  border-bottom:3px solid #2a2e36;
+  position:relative;
+}
+.lights::before{
+  content:"";
+  position:absolute;left:0;right:0;top:5px;height:2px;
+  background:rgba(247,251,252,.35);
+}
+
+.btn-primary{
+  color:#fff;
+  background:linear-gradient(180deg,#1E7C8C 0%,#15616E 55%,#0E4650 100%);
+  border-color:#0A343C;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 3px 0 #0A343C,0 8px 16px rgba(10,52,60,.28);
+}
+.btn-primary:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.42),0 4px 0 #0A343C,0 10px 20px rgba(10,52,60,.32)}
+.btn-primary:active{transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(0,0,0,.25),0 1px 0 #0A343C}
+
+.btn-warm{
+  color:#fff;
+  background:linear-gradient(180deg,#D4655C 0%,#B4453C 55%,#8E342E 100%);
+  border-color:#6E2824;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.36),0 3px 0 #6E2824,0 8px 16px rgba(110,40,36,.28);
+}
+.btn-warm:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-warm:active{transform:translateY(2px);box-shadow:inset 0 1px 2px rgba(0,0,0,.22),0 1px 0 #6E2824}
+
+.btn-outline{
+  color:#11141B;
+  background:linear-gradient(180deg,#FFFFFF 0%,#E7F6F8 100%);
+  border-color:#11141B;
+  box-shadow:inset 0 1px 0 #fff,0 3px 0 #11141B,0 6px 14px rgba(17,20,27,.12);
+}
+.btn-outline:hover{color:#0E4650;border-color:#11141B}
+.btn-ghost-dark{
+  color:#F7FBFC;
+  border-color:rgba(247,251,252,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 3px 0 #050608,0 6px 14px rgba(0,0,0,.28);
+}
+
+.eyebrow{
+  font-family:var(--fd);
+  font-size:22px;
+  font-weight:400;
+  letter-spacing:0;
+  text-transform:none;
+  color:#0E4650;
+  margin-bottom:6px;
+}
+.eyebrow.warm{color:#8E342E}
+.tex-dark .eyebrow{color:#8EDCEA}
+
+.hero{padding:22px 0 36px;position:relative}
+.hero h1{
+  font-size:clamp(34px,8.4vw,62px);
+  line-height:1.18;
+  color:#11141B;
+  text-shadow:2px 3px 0 rgba(76,179,200,.55);
+}
+.hero .lead{color:#1C3340}
+.hero-meta{border-top:3px solid #11141B;color:#1C3340}
+.hero-meta strong{color:#11141B}
+.photo-frame{
+  border:3px solid #11141B;
+  border-radius:14px;
+  box-shadow:6px 7px 0 rgba(17,20,27,.88),0 16px 28px rgba(17,20,27,.16);
+}
+.hero-caption strong{color:#0E4650;font-family:var(--fd);font-weight:400;font-size:18px}
+.hero-caption span{color:#1C3340}
+
+.section h2,.sec-head h2,.page-hero h1{
+  line-height:1.2;
+}
+.sec-head h2{font-size:clamp(32px,5vw,48px)}
+.page-hero h1{font-size:clamp(34px,7vw,56px)}
+.page-hero{border-bottom:4px solid #11141B}
+.card{
+  border:2px solid #11141B;
+  box-shadow:4px 5px 0 rgba(17,20,27,.85);
+  background:#fff;
+}
+.card-body h3{font-size:26px;line-height:1.2}
+.icon-badge{background:rgba(76,179,200,.28);color:#0E4650;border:1.5px solid #11141B}
+.icon-badge.warm{background:rgba(196,82,71,.14);color:#8E342E;border-color:#11141B}
+.icon-badge.dark{background:rgba(76,179,200,.18);color:#8EDCEA;border-color:rgba(142,220,234,.45)}
+.info-item{border:2px solid #11141B;box-shadow:3px 3px 0 #11141B;background:#fff}
+.info-strip{border-top:0;border-bottom:4px solid #11141B}
+.quote-card{border:2px solid #11141B;box-shadow:4px 5px 0 #11141B}
+.quote-mark{font-family:var(--fd);color:#15616E;opacity:.8}
+.menu-cat-head{border-bottom:4px solid #11141B}
+.menu-cat-head h2{font-size:32px}
+.menu-item{border:1.5px solid rgba(17,20,27,.35);box-shadow:2px 2px 0 rgba(17,20,27,.18)}
+.menu-item .mprice,.card-list .price{color:#0E4650}
+.pill{border:1.5px solid #11141B}
+.pill.sig{background:rgba(76,179,200,.22);border-color:#11141B;color:#0E4650}
+.form-card{border:2px solid #11141B;box-shadow:4px 5px 0 #11141B}
+.site-footer{border-top:4px solid #4CB3C8}
+.site-footer h4{color:#8EDCEA}
+.ftr-logo{height:48px}
+
+/* steel beam divider */
+.beam{
+  height:10px;
+  background:
+    repeating-linear-gradient(90deg, #11141B 0 14px, #2a3038 14px 16px, #11141B 16px 28px);
+  border-top:2px solid #3a414c;
+  border-bottom:2px solid #050608;
+}
+
+@media(max-width:430px){
+  .hero h1{font-size:36px;line-height:1.2}
+  .eyebrow{font-size:20px}
+  .brand-link img{height:42px}
+}
+@media(max-width:360px){
+  .hero h1{font-size:32px}
+  .brand-link img{height:40px}
+}
+
+/* end San Marvelous revision */
+
+/* senior polish */
+@media(max-width:430px){
+  .hero h1{font-size:40px;line-height:1.16}
+}
+@media(max-width:360px){
+  .hero h1{font-size:34px}
+}
+@media(max-width:520px){
+  .menu-cat-head{flex-wrap:wrap}
+  .menu-cat-head h2{font-size:28px;line-height:1.15}
+  .menu-cat-head span{margin-left:0}
+}
+.card-body h3{font-size:24px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="demobar">
+  <div class="wrap">
+    <img src="../brand/lfa-mark-96.webp" alt="LFA Works" width="24" height="18">
+    <p><strong>WEBSITE PREVIEW</strong> <span class="db-long">— Built for Jo’s Cafe in San Marcos by LFA Works.</span><span class="db-short">— Preview for Jo’s Cafe</span></p>
+    <a href="https://lfaworks.com" target="_blank" rel="noopener">lfaworks.com</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap hdr-row">
+    <a class="brand-link" href="../index.html" aria-label="Jo’s Cafe Home">
+      <img src="../brand/logo.png" srcset="../brand/logo.png 1x, ../brand/logo@2x.png 2x" alt="Jo’s Cafe — San Marcos, Est. 2014" width="177" height="46">
+    </a>
+    <nav class="nav-desktop" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../menu/">Menu</a><a href="../about/" class="active" aria-current="page">About & Art</a><a href="../reviews/">Reviews</a><a href="../contact/">Visit Us</a></nav>
+    <div class="hdr-actions">
+      <a class="btn btn-primary btn-sm" href="tel:+15128788448">Call (512) 878-8448</a>
+    </div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mob-drawer" aria-label="Toggle menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span>Menu</span>
+    </button>
+  </div>
+  <div id="mob-drawer" class="mob-drawer">
+    <nav aria-label="Mobile navigation"><a href="../index.html">Home</a><a href="../menu/">Menu</a><a href="../about/" class="active" aria-current="page">About & Art</a><a href="../reviews/">Reviews</a><a href="../contact/">Visit Us</a></nav>
+    <div class="mob-cta">
+      <a class="btn btn-primary" href="tel:+15128788448">Call (512) 878-8448</a>
+      <a class="btn btn-warm" href="https://maps.google.com/?q=310+Mary+St,+San+Marcos,+TX+78666" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</header>
+<div class="lights" aria-hidden="true"></div>
+<main id="main">
+
+<section class="page-hero tex-light">
+  <div class="wrap">
+    <div class="eyebrow">Est. May 2014 · San Marcos, Texas</div>
+    <h1>Our Story &amp; Local Art Showcase</h1>
+    <p>How a neighborhood “mom and mom” coffee house turned a historic Mary Street cottage into one of San Marcos’s favorite gathering spots.</p>
+  </div>
+</section>
+
+<section class="section tex-alt">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow warm">Built by San Marcos Locals</div>
+      <h2 style="font-size:clamp(26px,3.8vw,36px);margin-bottom:14px">From Jo on the Go to 310 Mary Street</h2>
+      <p style="color:var(--muted);margin-bottom:14px">Before opening Jo’s Cafe in May 2014, co-owner Elizabeth Rios operated San Marcos coffee spot Jo on the Go for nearly 15 years. Together with co-owner Leah Molina, she saw a chance to build a sit-down neighborhood cafe on the Mary Street side of Texas State University.</p>
+      <p style="color:var(--muted);margin-bottom:14px">The turquoise cottage at 310 Mary St. had lived several lives before—a bakery, a yoga studio, and a private home. Rios and Molina added a full in-house kitchen so guests could pair fresh espresso with real breakfast plates, sweet-potato tacos, and toasted paninis.</p>
+      <p style="color:var(--muted)">Sitting right where the university meets the neighborhood, it’s common to see a longtime San Marcos resident chatting a table away from a student studying for midterms.</p>
+    </div>
+    <div class="photo-frame">
+      <picture><source type="image/webp" srcset="../img/jos-cottage-wide-480.webp 480w, ../img/jos-cottage-wide-800.webp 800w" sizes="(max-width:899px) 100vw, 540px"><img src="../img/jos-cottage-wide-800.jpg" srcset="../img/jos-cottage-wide-480.jpg 480w, ../img/jos-cottage-wide-800.jpg 800w" sizes="(max-width:899px) 100vw, 540px" alt="Jo's Cafe turquoise cottage and outdoor patio at 310 Mary St" loading="eager" decoding="async"></picture>
+    </div>
+  </div>
+</section>
+
+<section class="section tex-dark">
+  <div class="wrap split">
+    <div class="photo-frame" style="border-color:var(--line-d)">
+      <picture><source type="image/webp" srcset="../img/jos-dining-480.webp 480w, ../img/jos-dining-800.webp 800w, ../img/jos-dining-1200.webp 1200w" sizes="(max-width:899px) 100vw, 540px"><img src="../img/jos-dining-1200.jpg" srcset="../img/jos-dining-480.jpg 480w, ../img/jos-dining-800.jpg 800w, ../img/jos-dining-1200.jpg 1200w" sizes="(max-width:899px) 100vw, 540px" alt="Local art displayed on the sage green walls inside Jo's Cafe" loading="eager" decoding="async"></picture>
+    </div>
+    <div>
+      <div class="eyebrow">Rotating Every Month</div>
+      <h2 style="font-size:clamp(26px,3.8vw,36px);margin-bottom:14px">Supporting Local San Marcos Artists</h2>
+      <p style="color:var(--muted-d);margin-bottom:14px">Since opening our doors, Jo’s Cafe has dedicated its dining room walls to a revolving monthly showcase of local artists—from San Marcos wildlife scratchboard pieces to paintings, textiles, and mixed media.</p>
+      <p style="color:var(--muted-d);margin-bottom:22px">Interested in exhibiting your work at Jo’s Cafe? Reach out to our art coordinator or stop by the counter on Mary Street.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px">
+        <a class="btn btn-primary" href="mailto:Jomonthlyart@gmail.com">Email Jomonthlyart@gmail.com</a>
+        <a class="btn btn-ghost-dark" href="../contact/">Visit 310 Mary St</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer tex-dark">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <img class="ftr-logo" src="../brand/logo-white.png" srcset="../brand/logo-white.png 1x, ../brand/logo-white@2x.png 2x" alt="Jo’s Cafe" width="177" height="46">
+        <p>San Marcos’s neighborhood coffee house and all-day breakfast kitchen at 310 Mary St. Serving espresso, sweet-potato breakfast tacos, pancakes, and local art since May 2014.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul class="ftr-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../menu/">Breakfast, Lunch &amp; Coffee Menu</a></li>
+          <li><a href="../about/">Our Story &amp; Local Artists</a></li>
+          <li><a href="../reviews/">Guest Reviews</a></li>
+          <li><a href="../contact/">Hours, Directions &amp; Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit Jo’s Cafe</h4>
+        <ul class="ftr-links">
+          <li>310 Mary St, San Marcos, TX 78666</li>
+          <li>Between Burleson St &amp; W. Hutchison St</li>
+          <li>Open Daily: 7:00 AM – 5:00 PM</li>
+          <li><a href="tel:+15128788448">(512) 878-8448</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>© 2026 Jo’s Cafe · San Marcos, Texas</span>
+      <a class="lfa-credit" href="https://lfaworks.com" target="_blank" rel="noopener">
+        <img src="../brand/lfa-mark-96.webp" alt="LFA Works" width="24" height="18">
+        <span>Demo preview crafted by LFA Works</span>
+      </a>
+    </div>
+  </div>
+</footer>
+<script>(function(){
+  var btn=document.querySelector('.menu-btn');
+  var drw=document.getElementById('mob-drawer');
+  if(btn&&drw){
+    btn.addEventListener('click',function(){
+      var open=drw.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  var form=document.getElementById('jos-contact-form');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var out=document.getElementById('form-status');
+      if(out){
+        out.textContent='Demo preview note: In your live site, this message sends directly to Jo’s Cafe. For today’s orders or questions, call (512) 878-8448.';
+        out.style.display='block';
+      }
+      form.reset();
+    });
+  }
+})();</script>
+</body>
+</html>
