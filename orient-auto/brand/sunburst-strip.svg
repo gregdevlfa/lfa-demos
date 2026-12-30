@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="36" viewBox="0 0 240 36">
+  <rect width="240" height="36" fill="#161824"/>
+  <g fill="#D8CC8C">
+    <path d="M0 36 L18 8 L28 36 Z"/>
+    <path d="M36 36 L52 4 L64 36 Z"/>
+    <path d="M72 36 L90 10 L102 36 Z"/>
+    <path d="M110 36 L126 2 L140 36 Z"/>
+    <path d="M148 36 L164 9 L176 36 Z"/>
+    <path d="M184 36 L202 4 L214 36 Z"/>
+    <path d="M222 36 L236 12 L240 20 L240 36 Z"/>
+  </g>
+  <rect y="32" width="240" height="4" fill="#D8CC8C"/>
+</svg>
