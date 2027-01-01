@@ -1,0 +1,187 @@
+/* Infinity G Plumbing: high-level 3D homepage concept (layered on v2 styles) */
+
+/* ---------- Hero with 3D stage ---------- */
+.hero.hero-3d {
+  display: block;
+  min-height: 0;
+  background: #141414;
+  isolation: isolate;
+}
+.hero-3d .hero-studio {
+  background:
+    radial-gradient(ellipse 60% 70% at 78% 42%, rgba(255,255,255,0.10), transparent 62%),
+    radial-gradient(ellipse 50% 60% at 8% 100%, rgba(255,255,255,0.04), transparent 70%),
+    linear-gradient(160deg, #1d1d1d 0%, #141414 48%, #0c0c0c 100%);
+}
+.hero-3d .hero-studio::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.028) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 80% at 70% 50%, #000 20%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 80% at 70% 50%, #000 20%, transparent 80%);
+}
+.hero-3d .hero-shade {
+  background:
+    linear-gradient(90deg, rgba(8,8,8,0.92) 0%, rgba(10,10,10,0.78) 38%, rgba(12,12,12,0.25) 62%, rgba(12,12,12,0.05) 100%),
+    linear-gradient(0deg, rgba(5,5,5,0.55), transparent 45%);
+}
+.hero-3d .hero-infinity { opacity: 0.9; }
+.hero-3d .hero-content { padding-block: clamp(30px, 3vw + 16px, 64px) clamp(28px, 2vw + 18px, 56px); }
+
+.hero-stage {
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+.stage-glow {
+  position: absolute;
+  inset: 8% 6% 10%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 45%, rgba(255,255,255,0.16), rgba(255,255,255,0.04) 45%, transparent 70%);
+  filter: blur(6px);
+}
+.stage-floor {
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 7%;
+  height: 9%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.55), transparent 70%);
+  filter: blur(4px);
+}
+.stage-fallback, .stage-canvas, .hero-stage picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.stage-fallback { object-fit: contain; }
+.hero-stage picture { display: block; }
+.stage-canvas { opacity: 0; transition: opacity 0.7s ease; }
+.hero-stage.is-live .stage-canvas { opacity: 1; }
+.hero-stage.is-live .stage-fallback { opacity: 0; transition: opacity 0.7s ease; }
+.hero-stage.no-poster .stage-fallback { visibility: hidden; }
+
+/* Mobile / tablet: text first, 3D object below, never behind the headline */
+@media (max-width: 959px) {
+  .hero-3d .hero-shade {
+    background: linear-gradient(180deg, rgba(8,8,8,0.55) 0%, rgba(10,10,10,0.35) 60%, rgba(8,8,8,0.2) 100%);
+  }
+  .hero-3d .hero-content { position: relative; z-index: 2; padding-bottom: 8px; }
+  .hero-3d .hero-infinity { display: none; }
+  .hero-stage {
+    width: min(100%, 460px);
+    margin: -6px auto 0;
+    aspect-ratio: 1 / 0.86;
+  }
+  .hero-3d { padding-bottom: 112px; }
+  .hero-stage { aspect-ratio: 1 / 0.78; }
+}
+@media (max-width: 959px) {
+  .hero-3d .hero h1, .hero-3d h1 { font-size: clamp(40px, 11.4vw, 56px); }
+}
+
+/* Desktop: text left, 3D object right */
+@media (min-width: 960px) {
+  .hero-3d .hero-content { width: 56%; padding-right: 0; }
+  .hero-stage {
+    position: absolute;
+    top: 0;
+    right: max(0px, calc((100% - var(--max-w)) / 2 - 20px));
+    bottom: 0;
+    width: min(50%, 680px);
+  }
+  .hero-3d .hero-infinity { right: auto; left: -160px; top: auto; bottom: -60px; width: 520px; }
+}
+
+/* ---------- Scroll-driven chrome pipe rail ---------- */
+main { position: relative; }
+.flow-rail {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  border-radius: 6px;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(90deg, #3a3a3a 0%, #8a8a8a 35%, #d9d9d9 55%, #6a6a6a 100%);
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.25), 2px 0 6px rgba(0,0,0,0.18);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.flow-rail.is-ready { opacity: 0.85; }
+.flow-rail-fill {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  top: 0;
+  height: 100%;
+  border-radius: 6px;
+  transform-origin: top center;
+  transform: scaleY(var(--flow, 0));
+  background: linear-gradient(90deg, #6f8ea8 0%, #cfe3f2 40%, #ffffff 55%, #8fb0c9 100%);
+  box-shadow: 0 0 10px rgba(170, 205, 232, 0.55);
+}
+.flow-rail-drop {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--flow, 0) * 100%);
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #b9cfe0 45%, #5d7c95 100%);
+  box-shadow: 0 0 12px rgba(190, 220, 240, 0.8), 0 2px 4px rgba(0,0,0,0.35);
+}
+@media (max-width: 1279px) {
+  .flow-rail { right: 5px; }
+  .flow-rail-drop { width: 10px; height: 10px; margin: -5px 0 0 -5px; }
+}
+@media (min-width: 1280px) {
+  .flow-rail { left: max(10px, calc((100% - var(--max-w)) / 2 - 26px)); }
+}
+
+/* ---------- Cards with tilt and depth ---------- */
+.tilt {
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(.2,.7,.2,1), box-shadow 0.35s ease;
+  will-change: transform;
+}
+.tilt.is-tilting { transition: transform 0.08s linear, box-shadow 0.2s ease; }
+.tilt .service-icon-box, .tilt .promise-icon { transform: translateZ(28px); }
+.tilt h3, .tilt .card-link { transform: translateZ(18px); }
+.service-card.tilt, .price-card.tilt, .why-card.tilt { position: relative; }
+.service-card.tilt:hover, .price-card.tilt:hover, .why-card.tilt:hover {
+  box-shadow: 0 22px 44px -18px rgba(10, 12, 16, 0.35), 0 2px 6px rgba(10,12,16,0.06);
+}
+.work-fig.tilt { transition: transform 0.35s cubic-bezier(.2,.7,.2,1); }
+
+/* ---------- Concept badge (small, tasteful) ---------- */
+.concept-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt { transition: none; }
+  .stage-canvas { display: none; }
+  .flow-rail-fill { transform: scaleY(1); }
+  .flow-rail-drop { display: none; }
+}
+
+/* desktop scrim so the sculpture never crowds the headline */
+@media (min-width: 960px) {
+  .hero-3d .hero-shade {
+    background:
+      linear-gradient(90deg, rgba(8,8,8,0.94) 0%, rgba(10,10,10,0.86) 44%, rgba(12,12,12,0.42) 58%, rgba(12,12,12,0.04) 72%),
+      linear-gradient(0deg, rgba(5,5,5,0.55), transparent 45%);
+  }
+}
